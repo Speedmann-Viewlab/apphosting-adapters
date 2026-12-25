@@ -2,6 +2,7 @@
 const SPEEDY50 = "https://viewlab-speedy50.web.app/speedy50";
 const PONG = "https://viewlab-speedy50.web.app/pong";
 const IGNAZ = "https://viewlab-speedy50.web.app/Ignaz";
+const LICHT = "https://viewlab-speedy50.web.app/Licht";
 
 const nextConfig = {
   async rewrites() {
@@ -12,6 +13,8 @@ const nextConfig = {
       { source: "/pong/:path*", destination: `${PONG}/:path*` },
       { source: "/Ignaz", destination: `${IGNAZ}/index.html` },
       { source: "/Ignaz/:path*", destination: `${IGNAZ}/:path*` },
+      { source: "/Licht", destination: `${LICHT}/index.html` },
+      { source: "/Licht/:path*", destination: `${LICHT}/:path*` },
     ];
   },
 };
